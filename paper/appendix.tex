@@ -1,0 +1,48 @@
+\newpage\sect{Appendix. Coordinates for independent reconstruction}
+In the equation $y^2+xy=x^3+Ax+B$ and the field polynomial $aX^3+bX^2+cX+d$, the following entries give the exact integers. Concatenate continued lines of the same entry. The 32 ordered rational points are duplicated in the original public witness and in \texttt{baseline/field/inputs.json}.
+
+\begin{tabular}{@{}l l@{}}
+$A$ & \texttt{-2862392899139891916550046700194750245224004059344534405433142872}\\
+ & \texttt{6899413}\\
+$B$ & \texttt{16366380970220279630250861194633604823688757308892533348756934401}\\
+ & \texttt{81143871885452358966522018914326964558817}\\
+$a$ & \texttt{1813690731140259738624}\\
+$b$ & \texttt{-166428787897404794551719577219549637}\\
+$c$ & \texttt{-5009932096737849124644837873392342123568857560132}\\
+$d$ & \texttt{2308509480565594206724847964837977063282595421093820130709495}\\
+$D$ & \texttt{17124103892649104443503149732810608399859882554970340793591470379}\\
+ & \texttt{70523840092115858860020067019691385229442246235233564202511128246}\\
+ & \texttt{447409421041116565756829269956269765884}\\
+\end{tabular}
+
+\sub{Point, virtual and character probes}
+The following $(p,t)$ use the finite projective coordinate $\theta=t\bmod p$. The Legendre bits of each point squareclass at these 32 individual primes give the invertible point matrix. Remove the local uniformizer to its actual exponent before taking a unit residue.
+\begin{quote}\ttfamily\small
+29:10, 61:59, 61:6, 67:35, 67:11, 71:70, 97:13\\
+101:13, 113:78, 127:13, 137:11, 137:7, 151:81, 151:128\\
+167:30, 173:74, 181:17, 181:64, 191:47, 191:100, 193:62\\
+197:3, 199:73, 211:21, 223:62, 239:129, 239:64, 241:239\\
+251:20, 263:48, 269:174, 269:59
+\end{quote}
+For the 24-dimensional virtual space the actual $(p,t)$ probes in order are
+\begin{quote}\ttfamily\small
+61:50, 61:59, 137:11, 137:7, 151:81, 151:128, 181:17\\
+181:69, 191:47, 191:100, 239:31, 239:129, 269:174, 269:213\\
+311:56, 311:240, 373:111, 373:97, 389:181, 389:360, 409:185\\
+29:3, 29:10, 67:11
+\end{quote}
+The corresponding point-product masks followed by $-1$ are
+\begin{quote}\ttfamily\small
+89, 565, 3497, 21774, 37896\\
+77984, 139697, 263425, 529687, 1049730\\
+2105604, 4195469, 8392990, 16786609, 33555865\\
+67117096, 134219188, 268439835, 536883336, 1073742862\\
+2147496244, 1073750032, 9
+\end{quote}
+Bit zero selects the first public point. The last two point masks here are the strict character and the additional virtual product. The inverse matrix and all valuation words are in the accompanying projection certificate.
+
+\sub{Public witness integrity}
+The SHA-256 of the complete 93,826,276-byte file is\\
+\texttt{d62fb56857586dde6141cdae86c3bb29791ef30472af81c1e8f614814462d1f0}.\\
+The SHA-256 of the decompressed member starting at byte 2999 is\\
+\texttt{6dc7df4e6177beb2d494ad222aa504531108cee1e54bbab9f9568c4d1383e35b}.

@@ -1,0 +1,30 @@
+{
+  "description": "Recorded measurements for completed local verification stages.",
+  "coverage": "These completed stages precede the dense rank calculation. There is no successful end-to-end timing record for this local rerun. The original full-replay measurements are in paper/timing.tex.",
+  "stages": [
+    {
+      "stage": "Compile the reference checker",
+      "elapsed_seconds": 2.253,
+      "user_cpu_seconds": 0.9063589999999999,
+      "system_cpu_seconds": 0.07651,
+      "peak_process_rss_kib": 52356,
+      "exit_code": 0
+    },
+    {
+      "stage": "Reconstruct the signed source relation matrix",
+      "elapsed_seconds": 97.189,
+      "user_cpu_seconds": 39.97272,
+      "system_cpu_seconds": 2.852725,
+      "peak_process_rss_kib": 1222596,
+      "exit_code": 0
+    },
+    {
+      "stage": "Bind matrix rows, operations and core entries to their source",
+      "elapsed_seconds": 120.373,
+      "user_cpu_seconds": 93.0134,
+      "system_cpu_seconds": 7.042546,
+      "peak_process_rss_kib": 2785084,
+      "exit_code": 0
+    }
+  ]
+}

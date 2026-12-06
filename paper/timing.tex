@@ -1,0 +1,10 @@
+\sub{Measured resources}
+\begin{tabular}{@{}lrr@{}}\toprule
+Replay group & Stage wall seconds & Peak process RSS (KiB)\\\midrule
+Public matrix, dense rank and signed half-ideals & 1925.985 & 4,861,824\\
+Analytic and local checks including regeneration of labels & 227.999 & 1,234,128\\
+Full verification, sum of stages & 2153.984 & 4,861,824\\
+Candidate discovery, outside the verification total & 18.673 & 105,100\\\bottomrule
+\end{tabular}
+
+The dense rank by itself took 1746.635 seconds. Its temporary clearing file reached 9,114,361,560 bytes. The public matrix working directory held another 1,293,359,320 bytes including the original witness. The analytic replay directory was 60,224,000 bytes. The summed CPU time for verification was 7404.097 seconds. Wall times here are sums of measured stages, some of which ran concurrently during discovery. Memory is the largest observed individual process RSS, not a concurrent-process aggregate. The archive records the exact integer outputs and timings.

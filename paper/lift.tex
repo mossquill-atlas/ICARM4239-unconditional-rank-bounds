@@ -1,0 +1,25 @@
+\newpage\sect{9. A finite ideal representing the residual Cassels pairing}
+There is a partial comparison that keeps the true elliptic action. Let $M=E[2]$. Write $\bar\lambda:X_H\to J/2J$ for the earlier half-ideal map followed by $J[2]\to J/2J$. We construct another linear map $T_E:X_H\to J/2J$ by local ideals, with
+\[
+ C_E(a,b)=b(T_E(a)),\qquad
+ C_E(a,b)-B(b,a)=b\bigl(T_E(a)-\bar\lambda(a)\bigr) .
+\]
+All evaluations in this section are additive in $\F_2$. The construction makes no identification of $E[4]$ with a constant cyclic module. Its value on an unknown residual character has not been evaluated.
+
+\textbf{Construction.} Given $a\in X_H$, choose $A\in H^1(\Q,E[4])$ mapping to $a$. Such a lift exists. The connecting obstruction in $H^2(\Q,M)$ is everywhere locally zero, because local Kummer classes have local Kummer lifts. The local-global kernel in $H^1(\Q,M)$ is zero by the split cubic norm description and the local-global principle for squares in $K$. The Weil pairing and Poitou--Tate duality therefore give zero local-global kernel in $H^2(\Q,M)$. This use of duality imposes no Selmer condition on the resulting global lift.
+
+For each finite $v$ choose a local four-Kummer lift $A_v^K$ of $a_v$. Choose $d_v\in H^1(\Q_v,M)$ whose image in $H^1(\Q_v,E[4])$ is $A|_v-A_v^K$. Write its cubic squareclass as $(d_{v,P})_{P\mid v}$. Make unramified choices outside finitely many primes. Indeed at odd good primes the four-Kummer classes are unramified by connected reduction. At a good prime where $A$ is unramified all the modules are unramified, and exactness on the quotient by inertia supplies an unramified preimage of the difference. Define
+\[
+ D_E(a;A)=\prod_{v\text{ finite}}\prod_{P\mid v}P^{\,v_P(d_{v,P})\bmod 2},
+ \qquad T_E(a)=[D_E(a;A)]\bmod(H+2G).
+\]
+At a good odd prime any nonzero parity here can be read directly from the tame inertia of $A$. The local four-Kummer lift is unramified there, and $M,E[4]$ have trivial inertia action. Thus restricting to inertia gives the inclusion of the parity vector of $d_v$ into $E[4]$. In each unramified cubic factor it is the usual tame quadratic character corresponding to an odd valuation. At the two type $I_1$ primes the definition by local subtraction remains valid without this shortcut.
+
+\textbf{Proof of the formula and independence.} By the Weil-pairing definition of the Cassels--Tate pairing (Fisher--Schaefer--Stoll, \S3), $C_E(a,b)$ is the sum of the local invariants of $d_v\cup_{e_2}b_v$, with $1/2\in\Q/\Z$ identified with one. The sign in the difference of lifts is immaterial at exponent two. The Weil pairing on $M$ is the dot product on the even subspace of the permutation module on the three nonzero torsion points. The diagonal is zero and two different nonzero vectors have dot product one. Shapiro's lemma and corestriction of Brauer classes therefore express each invariant as the sum of quadratic Hilbert norm-residue bits in the factors $K_P$. Every $b\in X_H$ is unramified, so its local character on $K_P^*$ factors through valuation and sends a uniformizer to $b(P)$. The real terms vanish. The sum equals $b(D_E(a;A))$. All small bad primes have classes in $H$, including the degree-two partner at 89. Their factors can be dropped. Every change of choices yields the same evaluations for every $b\in X_H$. The duality of $J/2J$ with $X_H$ then proves both independence and linearity of $T_E$. This retains auxiliary good primes of ramification of the global lift.
+
+\textbf{Consequence.} Set $e=\rk(T_E-\bar\lambda)$ and let $u$ count cyclic factors of $J_{(2)}$ of order at least four. The rank inequality gives
+\[
+ \rk C_E=\rk T_E\ge q-u-e,\qquad
+ \rk E(\Q)\le32+\min(q,u+e).
+\]
+For $q=42$ we have $u\le1$. A uniform bound $e\le40$ in that case would give nonzero $C_E$. Its even rank would give $\rk E(\Q)\le72$. No upper bound on $e$ strong enough for a further step is proved here. A direct proof that $T_E$ is injective would prove rank 32 for every $q$.

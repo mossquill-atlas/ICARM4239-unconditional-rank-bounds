@@ -1,0 +1,26 @@
+\newpage\sect{10. The two mod-four Galois actions}
+There is an explicit second lift that explains arithmetically where $\bar\lambda$ comes from. Define
+\[
+ M_4^0=\ker(\operatorname{Res}_{K/\Q}\mu_4\xrightarrow{\mathrm{Nm}}\mu_4).
+\]
+The norm is split by the diagonal cube map, since $3\cdot3=1\bmod4$. This is free of rank two over $\Z/4$ on geometric points, with subgroup of doubles and reduction both canonically $M$. The same is true of $M_4^E=E[4]$. Choose a linear identification of the underlying free modules inducing the fixed mod-two identification. Denote the two actions by $r_0,r_E$ and their common reduction by $\bar r$. Define $t(g)\in\mathrm{End}_{\F_2}(M)$ by
+\[
+ r_E(g)r_0(g)^{-1}=1+2t(g).
+\]
+Direct multiplication shows $t$ is a cocycle for the conjugation action. Changing the identification by $1+2h$ changes it by a coboundary. The class is nonzero. Indeed $\det r_E=\chi_4$ by the Weil pairing, where $\chi_4$ is the mod-four cyclotomic character. The determinant on the rank-two sum-zero permutation module is the sign character, and the scalar cyclotomic factor has square one. Thus $\det r_0=\operatorname{sgn}$ and
+\[
+ (-1)^{\operatorname{tr}t(g)}=\chi_4(g)\operatorname{sgn}(g).
+\]
+The trace is the quadratic character of $\Q(\sqrt{-D})$, understood up to square factors. The cubic is irreducible at 7, so its Frobenius is an even three-cycle, whereas $7\equiv3\bmod4$. This checks trace one at a good prime. In particular the two modules cannot be globally identified as Galois modules. This fact alone does not distinguish their induced pairings.
+
+Take $a\in X_H$ represented by $s\in K^*$, $\Nm s=h^2\in\Q^{*2}$, and set $w=s^3/\Nm s$. Then $\Nm w=1$ and $w$ represents $a$ modulo squares. Since the norm is split, its fourth-power Kummer class supplies an unrestricted lift $A_0\in H^1(\Q,M_4^0)$. If $I_s^2=(s)$, the half-ideal of $w$ is $I_s^3/(h)$, of the same class as $I_s$. In any odd local factor $K_P$ the fourth roots of a unit lie in an unramified extension, and restriction to inertia of the fourth-root Kummer cocycle of $w$ is the quadratic tame character to the power $v_P(w)/2\bmod2$. This gives a local realization of the half-ideal parity vector. No saturation or principality of $I_s$ is used.
+
+Represent the unrestricted elliptic lift $A_E$ and this explicit $A_0$ by crossed cocycles with precisely the same reduction $a(g)$, adjusting by a coboundary if needed. In the chosen underlying module define the one-cochain $z(g)=(A_E(g)-A_0(g))/2$ in $M$. The crossed-cocycle identities give
+\[
+ (dz)(g,h)=t(g)\bar r(g)a(h)=(t\smile a)(g,h).
+\]
+At good odd primes $r_E$ and $r_0$ are unramified, and the reduction of both cocycles vanishes on inertia. Restricting $z$ to tame inertia therefore gives precisely the difference between the elliptic defect parity and the model half-ideal parity in the cubic factors. Changes of a cocycle representative by a coboundary have zero inertia restriction there. Together with the genuine local subtraction at the two large $I_1$ primes and the vanishing of small-prime classes modulo $H$, this represents the correction $T_E-\bar\lambda$ by a specified inhomogeneous cochain equation. Although $t$ is unramified away from the bad primes, a trivializing cochain $z$ can have auxiliary good-prime ramification. Controlling the classes of these auxiliary ideals is exactly what remains to obtain a useful rank bound on the correction. Simply dropping them would invalidate the comparison.
+
+The coefficient class has full image on the kernel of reduction mod two. The residual image is $S_3$ by irreducibility and nonsquare discriminant. The curve has multiplicative reduction at 13 with $v_{13}(\Delta)=2$. Over the maximal unramified extension its Tate parameter has valuation two, so inertia on $E[4]$ contains a transvection $1+2N$ with nonzero rank-one nilpotent $N$. Conjugating by $S_3$ gives the three nonzero nilpotents, which span the three-dimensional traceless matrix space. Complex conjugation is trivial on the three real division roots and has determinant $-1$ on $E[4]$. It supplies a fourth, trace-one kernel direction. Hence the mod-four image is all 96 elements of $\mathrm{GL}_2(\Z/4)$. For $g=1+2X$, the model action is $(1+2\operatorname{tr}X)I$, so $t(g)=X+(\operatorname{tr}X)I$. This linear operation is an involution on all 16 matrices. A coboundary vanishes on the mod-two kernel. Thus no change of identification makes $t$ factor through the cubic splitting group, or through that group plus only the cyclotomic bit. This conclusion concerns the coefficient cocycle. It does not claim that all 16 directions survive in the Selmer pairing.
+
+A control shows why the isomorphism $X_H\to J[2]$ is also a curve-specific input. In the cubic of discriminant 1957 below, with $H=0$, the nontrivial ordinary character is represented by the unit $3-y$. Its half-ideal is the unit ideal, so the analogous map has nontrivial kernel.

@@ -1,0 +1,21 @@
+\newpage\sect{12. An auxiliary-prime formula with one label per prime}
+A useful normalization removes the two large $I_1$ places along with any other specified finite set. It does introduce unrestricted auxiliary primes. Let $S$ be any finite set of rational places containing the bad primes and infinity. The map
+\[
+ H^1(\Q,M)\longrightarrow\prod_{v\in S}H^1(\Q_v,M)
+\]
+is surjective. In fact choose cubic squareclasses $x_v$ of square norm at the specified places. Local squareclasses are open in the product of the local factors. Weak approximation in $K$ produces $x\in K^*$ in all the prescribed local classes. Then $x^3/\Nm x$ has norm one and still represents every $x_v$, since each local $\Nm x_v$ is a square. This argument also handles the prescribed real signs.
+
+Given $A_E$ as in Section 9, apply this surjectivity to a preimage of each $A_E|_v-A_v^K$. Subtract the image of the resulting global two-class from $A_E$. The new unrestricted lift agrees with an actual local four-Kummer lift simultaneously at every place of $S$. Thus all $d_v$ in $S$ may be set to zero. Separately multiply $s$ by a global square to arrange that $v_P(s)=0$ for every finite $P$ above $S$. This is possible by the same approximation, since the valuations of $s$ were even. The normalized $w=s^3/\Nm s$ is then a unit at each such $P$. Both $T_E(a)$ and $T_E(a)-\bar\lambda(a)$ now have ideal representatives supported entirely outside $S$. This removes local tests at $P_1,P_2$ from this normalized ideal formula without declaring them split or asserting an everywhere Selmer-compatible lift.
+
+At $p\notin S$ both modules are unramified. The inertia parity vector for $d_v$ has weighted sum zero mod two by its square norm. The parity vector of the half-ideal of $w$ has that property as well, since $\Nm w=1$. Their difference has the following exact transformation in $G/2G$.
+\[
+\begin{array}{c|c|l}
+\text{splitting of }p & \text{nonzero allowed vector} & \text{equivalent ideal class}\\\hline
+111 & (1,1,0)\text{ and permutations} & \text{the unused linear prime}\\
+12 & (0,1) & \text{the linear prime}\\
+3 & \text{none} & 0
+\end{array}
+\]
+Indeed the sum of all prime classes above an unramified $p$ is the zero class of $(p)$. In the split case its use replaces the two selected primes by the complementary one. In the mixed case it replaces the selected degree-two prime by the linear one. Consequently one exact representative of the correction in $J/2J$ is a product of at most one degree-one prime over each of finitely many auxiliary good rational primes. Its class can be tested against certified relation codes with the original labels. The same statement applies to $T_E(a)$ alone. There is no upper bound here on the norms or the number of the auxiliary primes. Choosing $S$ to contain an arbitrarily long initial prime range is allowed. The new lift may then use primes outside that range, so the normalization does not eliminate the global obstruction.
+
+In particular, on the largest remaining case $q=42$ it suffices to prove that all such correction classes span a space of dimension at most 40 in $J/2J$. To settle the original question uniformly by this route, a sufficient endpoint is that $a\mapsto T_E(a)$ is injective. The field-disjointness theorem explains why direct enumeration of simultaneous lifts may be expensive. It gives no lower bound on the cost of a formula for their auxiliary ideal classes. This distinction leaves room for a global reciprocity or transmission of principal relations to those particular classes.
