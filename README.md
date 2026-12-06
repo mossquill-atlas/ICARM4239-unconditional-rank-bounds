@@ -3,7 +3,7 @@
 The published curve satisfies
 
 ```math
-32 \leq \operatorname{rank} E(\mathbb{Q}) \leq 74.
+32 \leq \mathrm{rank}\,E(\mathbb{Q}) \leq 74.
 ```
 
 A signed, five-scale Hecke estimate bounds the class-group quotient in its cubic division field. The residual elliptic 2-Selmer dimension is even and at most 42. The 32 points and the curve are due to Noam Elkies, Zev Klagsbrun and Samuel Li. [ICARM entry 4239](https://elliptic-rank.icarm.cloud/curve/4239)
